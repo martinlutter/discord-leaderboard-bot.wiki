@@ -1,0 +1,1 @@
+`sam local start-api -t ./cdk.out/LeaderboardBot.template.json --warm-containers EAGER --profile discord-leaderboard-bot`
